@@ -167,16 +167,20 @@
       2014
      ],
      "date_status": "partial",
-     "date_label": "июнь – начало сентября 2014 (источники расходятся)",
-     "summary": "По Wikipedia, бои за аэропорт начались 8 июня 2014 года; по Kyiv Post оборона продолжалась до начала сентября 2014 года. Точные даты требуют сверки.",
+     "date_label": "апрель/июнь 2014 – 1 сентября 2014 (источники по началу расходятся)",
+     "summary": "Армия Inform (ЗСУ): десантники 80-й бригады держали оборону Луганского аэропорта с апреля 2014 в полном окружении; в июле украинские войска пробили дорогу к аэропорту; оборона длилась 146 дней и завершилась в начале сентября 2014 (материал от 1 сентября 2020). По Wikipedia, бои за аэропорт описаны с 8 июня 2014. Точная дата начала расходится по источникам.",
      "note": "Координаты ориентировочные.",
      "sources": [
+      {
+       "title": "Армия Inform: 146-дневная оборона Луганского аэропорта",
+       "url": "https://armyinform.com.ua/2020/09/01/shist-rokiv-tomu-zavershylasya-146-denna-oborona-luganskogo-aeroportu/"
+      },
       {
        "title": "Luhansk International Airport (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Luhansk_International_Airport"
       },
       {
-       "title": "Kyiv Post: оборона аэропорта Луганска",
+       "title": "Kyiv Post",
        "url": "https://kyivpost.com/post/8514"
       }
      ],
@@ -201,11 +205,28 @@
      "years": [
       2014
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: с мая 2014",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "первый бой 26–27 мая 2014; второй бой с 28 сентября 2014 до 21 января 2015 (по украинским источникам оборона длилась до 23 января 2015)",
+     "summary": "Первый бой за аэропорт Донецка 26–27 мая 2014 (результат: украинская победа по Wikipedia). Второй бой начался 28 сентября 2014, несмотря на Минский протокол от 5 сентября; закончился 21 января 2015 (Wikipedia; AUSA), украинские источники называют 23 января 2015 (244 дня обороны).",
      "note": "Координаты ориентировочные.",
-     "sources": [],
+     "sources": [
+      {
+       "title": "First Battle of Donetsk Airport (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Battle_of_Donetsk_Airport"
+      },
+      {
+       "title": "Second Battle of Donetsk Airport (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Donetsk_Airport"
+      },
+      {
+       "title": "Офис Президента Украины: 20 января, день памяти защитников аэропорта",
+       "url": "https://ppu.gov.ua/en/press-center/20-sichnia-den-vshanuvannia-zakhysnykiv-donetskoho-aeroportu/"
+      },
+      {
+       "title": "AUSA Land Warfare Paper 125 (Fox, 2019)",
+       "url": "https://ArmyUniversity.edu/schoolfiles/caso/LWP-125-Cyborgs-at-Little-Stalingrad-A-Brief-History-of-the-Battle-of-the-Donetsk-Airport.pdf"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -227,11 +248,24 @@
      "years": [
       2014
      ],
-     "date_status": "needs_check",
-     "date_label": "2014",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "начало апреля 2014 (занят вооружёнными формированиями) – 25 июля 2014 (контроль украинских сил)",
+     "summary": "По Wikipedia: Лисичанск перешёл под контроль вооружённых формирований в начале апреля 2014; 24 июля 2014 украинская армия заявила о входе в город; 25 июля 2014 силы Украины закрепили контроль (статья о Лисичанске; статья о Горловке; Euromaidan Press, 6 августа 2014).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Lysychansk (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Lysychansk"
+      },
+      {
+       "title": "Horlivka (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Horlivka"
+      },
+      {
+       "title": "Euromaidan Press: Ukraine on a roll: The battle for Lysychansk, 6 августа 2014",
+       "url": "https://euromaidanpress.com/2014/08/06/ukraine-on-a-roll-the-battle-for-lysychansk/"
+      }
+     ],
      "scenario_id": ""
     },
     {
@@ -240,11 +274,16 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2022",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "partial",
+     "date_label": "25 июня – 3 июля 2022",
+     "summary": "Битва за Лисичанск: 25 июня – 3 июля 2022, российская победа (Wikipedia, список). Независимого источника на эту дату в ходе проверки не найдено.",
      "note": "Лисичанск назван в списке дважды; оставлены оба упоминания.",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -266,11 +305,20 @@
      "years": [
       2014
      ],
-     "date_status": "needs_check",
-     "date_label": "2014",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "21 июля 2014 – (контроль формирований ДНР сохранился); бои 21–22 июля и с 27 июля 2014",
+     "summary": "Wikipedia: битва за Горловку началась 21 июля 2014, когда украинские силы попытались вернуть город; бои 21–22 июля, затем возобновились 27 июля; Горловка осталась под контролем формирований ДНР и с 2014 года в основном под российской оккупацией. Окончание боёв и подробности по числу погибших не включены.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Battle of Horlivka (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Horlivka"
+      },
+      {
+       "title": "Horlivka (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Horlivka"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -279,8 +327,8 @@
    "id": "shakhtarsk",
    "name": "Шахтёрск",
    "pos": [
-    895.3,
-    363.2
+    894.2,
+    364.2
    ],
    "pos_status": "exact",
    "region": "donetsk",
@@ -292,21 +340,30 @@
      "years": [
       2014
      ],
-     "date_status": "needs_check",
-     "date_label": "2014",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "16 июля – 26 августа 2014 (бои в Шахтёрском районе); 27–30 июля 2014 — вход и отход украинских сил",
+     "summary": "Wikipedia: Шахтёрск занят вооружёнными формированиями ДНР с середины апреля 2014; 27 июля 2014 по сообщениям обеих сторон украинские силы входили в город; 30 июля формирования ДНР вновь взяли город под контроль. Бои в Шахтёрском районе — с 16 июля; 26 августа 2014 украинские силы покинули район (включая высоту Саур-Могила).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Shakhtarsk (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Shakhtarsk"
+      },
+      {
+       "title": "Battle in Shakhtarsk Raion (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_in_Shakhtarsk_Raion"
+      }
+     ],
      "scenario_id": ""
     }
    ]
   },
   {
    "id": "izvaryne",
-   "name": "Район Изварино (Южный котёл)",
+   "name": "Изварино (район «Южного котла»)",
    "pos": [
-    969.0,
-    362.4
+    969.7,
+    345.0
    ],
    "pos_status": "approx",
    "region": "luhansk",
@@ -318,14 +375,26 @@
      "years": [
       2014
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: лето 2014",
-     "summary": "Название «Южный котёл» не подтверждено в источниках, найденных при разработке. Рядом описаны бои у границы в районе Изварино (операция началась 12 июня 2014 года, Wikipedia). Нужно уточнить, о каком событии идёт речь.",
+     "date_status": "partial",
+     "date_label": "июль – 6–7 августа 2014 (окружение у Изварино; прорыв 6–7 августа)",
+     "summary": "В материалах Euromaidan Press (5 августа 2014) и сводках СНБО Украины (27 и 29 июля 2014) говорится о «южном котле» — окружении украинских сил в районе пограничного пункта Изварино (операция по блокированию границы началась 7 июня 2014). 16 июля 2014 Interfax сообщил о заявлении ЛНР, что украинские силы окружены у Изварино. «Изваринский прорыв» — выход украинских подразделений из окружения 6–7 августа 2014 (Цензор.нет; lb.ua). Точное соответствие названию «Южный котёл» в вашем списке нужно подтвердить; дата окружения («с середины июля») приблизительна.",
      "note": "Место ориентировочное.",
      "sources": [
       {
+       "title": "Euromaidan Press: Ukrainian Armed Forces introducing principles of modern warfare, 5 августа 2014",
+       "url": "https://euromaidanpress.com/2014/08/05/ukrainian-armed-forces-introducing-principles-of-modern-warfare/"
+      },
+      {
+       "title": "Censor.net: Events of Aug. 6–7, 2014 — breakthrough from encirclement",
+       "url": "https://censor.net/en/resonance/346971/events_of_aug_67_2014_72nd_mechanized_brigade_commander_mykhailo_drapatyi_headed_breakthrough_of_ukrainian"
+      },
+      {
        "title": "Fights on the Ukrainian–Russian border (2014) (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Fights_on_the_Ukrainian%E2%80%93Russian_border_(2014)"
+      },
+      {
+       "title": "СНБО Украины: сводка, 20 августа 2014",
+       "url": "https://rnbo.gov.ua/en/Diialnist/1785.html"
       }
      ],
      "scenario_id": ""
@@ -334,7 +403,7 @@
   },
   {
    "id": "checkpoint_32",
-   "name": "32-й блокпост",
+   "name": "32-й блокпост (трасса Луганск – Лисичанск)",
    "pos": null,
    "pos_status": "unknown",
    "region": "luhansk",
@@ -346,11 +415,16 @@
      "years": [
       2014
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: осень 2014",
-     "summary": "Найдено только упоминание боёв за 32-й блокпост осенью 2014 года. Место и даты требуют проверки.",
+     "date_status": "partial",
+     "date_label": "октябрь 2014 (бои у 32-го блокпоста; блокпост оставлен 27 октября 2014)",
+     "summary": "Радио Свобода: осенью 2014 года на трассе Р-66 (Бахмутская трасса, Луганск – Лисичанск) шли бои за 32-й блокпост; окружённый блокпост бойцы покинули 27 октября 2014 по договорённости с боевиками. По описанию в военно-исторической публикации блокпост находился в районе села Смелое (рядом со Славяносербском), в глубине территории, контролируемой формированиями ЛНР. Точные координаты не подтверждены, поэтому на карте не показан.",
      "note": "Координаты не подтверждены.",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Радио Свобода: Бої за 32-й блокпост",
+       "url": "https://www.radiosvoboda.org/a/boi-za-32-blokpost/31571908.html"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -373,11 +447,28 @@
       2022,
       2023
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "27 февраля 2022 (занят) – 10 сентября 2022 (возвращён); также бои 2023–2024",
+     "summary": "Купянск был занят российскими войсками 27 февраля 2022; бои за город — 8/9–16 сентября 2022 в рамках Харьковского контрнаступления (6 сентября – 2 октября 2022); 10 сентября 2022 украинские войска вернули Купянск (Kyiv Independent; Wikipedia), флаг над городом поднят 16 сентября (Ukranews). С октября 2023 бои на Купянском направлении возобновились (Украинская правда/ISW, 6 января 2024).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Battle of Kupiansk (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Kupiansk"
+      },
+      {
+       "title": "2022 Kharkiv counteroffensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/2022_Kharkiv_counteroffensive"
+      },
+      {
+       "title": "Kyiv Independent: Kupiansk, Izium liberated, 10 сентября 2022",
+       "url": "https://kyivindependent.com/national/kupiansk-izium-liberated-as-russian-defenses-collapse-amid-rapid-ukrainian-advance-in-kharkiv-oblast"
+      },
+      {
+       "title": "Ukranews: Syrskyi on Kupiansk axis",
+       "url": "https://ukranews.com/en/amp/news/964507-russian-army-has-no-strategic-success-on-kupiansk-axis-syrskyi"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -400,11 +491,16 @@
       2022,
       2023
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "partial",
+     "date_label": "с 19 сентября 2022 (бои на линии Сватово – Кременная; статус города в найденных материалах не подтверждён)",
+     "summary": "По Wikipedia (Luhansk Oblast campaign): с 19 сентября 2022 шли бои на линии Сватово – Кременная; в конце 2022 – начале 2023 Кременная считалась стратегически важным городом; 8–9 февраля 2023 началось российское наступление на этом направлении. Статус города и итоговые даты требуют сверки.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Luhansk Oblast campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Luhansk_Oblast_campaign"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -426,11 +522,24 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2022",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "конец февраля – 28 марта 2022 (город частично занят 14 марта; бой за Ирпень выигран Украиной 28 марта)",
+     "summary": "По Wikipedia: Ирпень частично захвачен российскими войсками 14 марта 2022, 28 марта 2022 украинские силы выиграли бой за Ирпень; 25 февраля подорван мост в Романове.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Russian occupation of Kyiv Oblast (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Russian_occupation_of_Kyiv_Oblast"
+      },
+      {
+       "title": "Kyiv Oblast: Irpin (kyivregiontours.gov.ua)",
+       "url": "https://kyivregiontours.gov.ua/memory/en"
+      },
+      {
+       "title": "CNN: Ukrainians have retaken Irpin, 31 марта 2022",
+       "url": "https://www.cnn.com/2022/03/31/europe/irpin-ukraine-war-destruction-intl/index.html"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -452,11 +561,32 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2022",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "24 февраля – 2 апреля 2022 (аэродром занят российскими войсками 25 февраля; освобождение 2 апреля)",
+     "summary": "24 февраля 2022 российские десантники атаковали аэродром «Антонов» в Гостомеле; 25 февраля аэродром перешёл под контроль российских войск; бои за город продолжались более месяца; 2 апреля 2022 украинские силы восстановили контроль (Wikipedia; МВД Украины; kyivregiontours).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Battle of Antonov Airport (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Antonov_Airport"
+      },
+      {
+       "title": "Battle of Hostomel (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Hostomel"
+      },
+      {
+       "title": "МВД Украины: хроника основных боёв",
+       "url": "https://mvs.gov.ua/en/news/xronika-osnovnix-bitv-na-pocatku-rosiiskogo-vtorgnennia"
+      },
+      {
+       "title": "Kyiv Oblast: Hostomel (kyivregiontours.gov.ua)",
+       "url": "https://kyivregiontours.gov.ua/memory/en/locations/military-town"
+      },
+      {
+       "title": "BBC: Amongst wreckage in Hostomel Airport, 2 апреля 2022",
+       "url": "https://www.bbc.com/news/av/world-europe-60968543"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -480,11 +610,20 @@
       2024,
       2025
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "partial",
+     "date_label": "наступление с 11 ноября 2024; захват отмечен 29 января 2025",
+     "summary": "Wikipedia (список): наступление на Великую Новосёлку с 11 ноября 2024. NYT и УНН 29 января 2025 сообщили о занятии города российскими войсками.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "The New York Times, 29 января 2025",
+       "url": "https://www.nytimes.com/2025/01/29/world/europe/russia-ukraine-war-donetsk-velyka-novosilka.html"
+      },
+      {
+       "title": "УНН / DeepState, 29 января 2025",
+       "url": "https://unn.ua/en/news/occupants-seize-velyka-novosilka-and-advance-to-other-settlements-deepstate"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -506,11 +645,24 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2022",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "с конца февраля 2022; занята российскими войсками 12 марта; возвращена Украиной 31 марта 2022",
+     "summary": "Bucha: по Wikipedia (список населённых пунктов) захвачена российскими войсками 12 марта 2022, возвращена украинскими силами 31 марта 2022. Отдельные статьи — Battle of Bucha, Bucha massacre. Даты занятия в разных источниках различаются (26 февраля — начало боёв).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Russian occupation of Kyiv Oblast (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Russian_occupation_of_Kyiv_Oblast"
+      },
+      {
+       "title": "Bucha massacre (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Bucha_massacre"
+      },
+      {
+       "title": "Reuters: Ukraine says Russian forces pushed back around Kyiv, 1 апреля 2022",
+       "url": "https://www.reuters.com/world/europe/russia-withdrawing-some-troops-kyiv-region-governor-2022-04-01/"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -530,11 +682,16 @@
      "id": "donetsk_ev",
      "title": "Донецк",
      "years": [],
-     "date_status": "needs_check",
-     "date_label": "период не указан",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "partial",
+     "date_label": "период не указан; по Wikipedia: город занят формированиями ДНР 7 апреля 2014",
+     "summary": "Wikipedia (Territorial control): Донецк захвачен формированиями ДНР 7 апреля 2014; город остаётся под их контролем (в таблице значится как удерживаемый Россией по состоянию на 22 февраля 2022). В вашем списке не указано, какой период и событие подразумеваются; требуется уточнение. Аэродромные бои 2014–2015 показаны отдельно.",
      "note": "В списке: «Донецк» отдельно от аэропорта. Период уточнить.",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Territorial control during the Russo-Ukrainian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Cities_and_towns_during_the_Russo-Ukrainian_War"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -543,8 +700,8 @@
    "id": "mariupol",
    "name": "Мариуполь и «Азовсталь»",
    "pos": [
-    846.5,
-    432.9
+    847.1,
+    440.0
    ],
    "pos_status": "exact",
    "region": "donetsk",
@@ -556,11 +713,24 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2022",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "24 февраля – 20 мая 2022 (основные бои закончились 16 мая; «Азовсталь» сдалась к 20 мая)",
+     "summary": "Осада Мариуполя: с 24 февраля по 20 мая 2022. Основные боевые действия закончились 16 мая, когда начался выход защитников «Азовстали»; российская сторона объявила о полной сдаче 20 мая (Wikipedia; Al Jazeera; Reuters/Investing.com).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Siege of Mariupol (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Siege_of_Mariupol"
+      },
+      {
+       "title": "Al Jazeera: Week 13 timeline",
+       "url": "https://www.aljazeera.com/news/2022/5/26/timeline-week-13-of-russias-war-in-ukraine"
+      },
+      {
+       "title": "Al Jazeera: Timeline of siege of Mariupol",
+       "url": "https://www.aljazeera.com:443/news/2022/3/31/timeline-russias-siege-of-ukraines-port-city-of-mariupol"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -582,11 +752,20 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2022",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "24 февраля – 14 мая 2022 (Харьков); позднее — Харьковское наступление 2022 и операции 2024",
+     "summary": "Битва за Харьков: 24 февраля – 14 мая 2022, украинская победа (Wikipedia, список). ISW 13 мая оценил, что Украина «вероятно, выиграла битву за Харьков». Наступление России на Харьковщину 2024 года (с 10 мая 2024) значится отдельно.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      },
+      {
+       "title": "The Guardian: Ukraine has won the battle of Kharkiv, 14 мая 2022",
+       "url": "https://www.theguardian.com/world/2022/may/14/ukraine-has-won-the-battle-of-kharkiv-analysts-say-as-kyiv-warns-of-long-phase-of-war"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -608,11 +787,24 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2022",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "25 февраля (по ряду источников 24 февраля) – 2 апреля 2022",
+     "summary": "Битва за Киев: 25 февраля – 2 апреля 2022, завершилась отводом российских войск (Wikipedia). Westpoint MWI даёт 24 февраля – 2 апреля.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Battle of Kyiv (2022) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Kyiv_(2022)"
+      },
+      {
+       "title": "MWI West Point: Battle of Kyiv",
+       "url": "https://mwi.westpoint.edu/urban-warfare-project-case-study-12-battle-of-kyiv/"
+      },
+      {
+       "title": "Reuters: Ukrainian troops have retaken full control of Kyiv region, 2 апреля 2022",
+       "url": "https://www.reuters.com/world/europe/ukrainian-troops-have-retaken-full-control-kyiv-region-says-deputy-defence-2022-04-02/"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -634,11 +826,20 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2022",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "25 февраля – 1 марта 2022 (захват); оккупация продолжается",
+     "summary": "Битва за Мелитополь: 25 февраля – 1 марта 2022, российская победа и оккупация города (Wikipedia, список). Мелитополь также назывался направлением летнего контрнаступления 2023 года, которое не достигло оперативного прорыва (Kyiv Independent по NYT, 29 марта 2025).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      },
+      {
+       "title": "Kyiv Independent: NYT — потенциальное наступление на Мелитополь, 29 марта 2025",
+       "url": "https://www.kyivindependent.com/nyt-potential-melitopol-offensive-was-sidelined-by-syrskyis-desire-to-take-back-bakhmut"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -660,11 +861,24 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2022",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "24 февраля – 30 июня 2022",
+     "summary": "Кампания за остров Змеиный: 24 февраля – 30 июня 2022, российские войска ушли с острова (Wikipedia, список боёв). 24 февраля 2022 пограничники на острове отказались сдаваться российскому кораблю; Госпогранслужба Украины тогда сообщила, что остров захвачен (Wikipedia, хронология).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      },
+      {
+       "title": "Timeline of the Russian invasion, 24 Feb – 7 Apr 2022 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Russian_invasion_of_Ukraine_(24_February_%E2%80%93_7_April_2022)"
+      },
+      {
+       "title": "Al Jazeera: Russian forces pull out of Snake Island, 30 июня 2022",
+       "url": "https://www.aljazeera.com/news/2022/6/30/russia-withdraws-from-ukraine-snake-island-in-black-sea"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -686,11 +900,20 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "24 февраля – 4 апреля 2022",
+     "summary": "Битва за Сумы: 24 февраля – 4 апреля 2022, украинская победа (Wikipedia, список). Сумская область в 2025 — отдельные события, не включены.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      },
+      {
+       "title": "National Post: Russian troops no longer hold settlements in Sumy region, 4 апреля 2022",
+       "url": "https://nationalpost.com/pmn/news-pmn/russian-troops-no-longer-hold-any-settlements-in-ukraines-sumy-region-says-governor"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -713,11 +936,20 @@
       2024,
       2025
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "partial",
+     "date_label": "с 18 июня 2024 (по Wikipedia; окончание в найденных материалах не подтверждено)",
+     "summary": "Wikipedia (список): Битва за Торецк с 18 июня 2024. Дата завершения и статус города в 2025 требуют сверки. Также Торецк (Дзержинск) упомянут в событиях 2014 года — в списке автора отдельно не указан.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      },
+      {
+       "title": "Battle of Toretsk (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Toretsk"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -739,11 +971,24 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2022",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "24 февраля – 2 марта 2022 (захват); освобождение 11–13 ноября 2022",
+     "summary": "Битва за Херсон: 24 февраля – 2 марта 2022, российская победа; оккупация города март–ноябрь 2022 (Wikipedia, список). Освобождение в ноябре 2022 требует отдельной ссылки. Возвращение города под контроль Украины — 11–13 ноября 2022 (VOA 12 ноября 2022; ISW 13 ноября 2022; El País 10 ноября 2022).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      },
+      {
+       "title": "VOA: победа Украины в Херсоне, 12 ноября 2022",
+       "url": "https://www.voanews.com/a/us-lauds-ukraine-s-extraordinary-victory-in-kherson/6831775.html"
+      },
+      {
+       "title": "ISW, 13 ноября 2022",
+       "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-november-13"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -765,11 +1010,16 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2022",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "partial",
+     "date_label": "24 февраля – 2 апреля 2022",
+     "summary": "По Wikipedia (список) Чернобыль захвачен российскими войсками 24 февраля 2022 и возвращён Украиной 2 апреля 2022. Подробности по самой АЭС требуют отдельной сверки (статья Capture of Chernobyl).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Russian occupation of Kyiv Oblast (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Russian_occupation_of_Kyiv_Oblast"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -792,11 +1042,20 @@
       2023,
       2024
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "10 октября 2023 – 17 февраля 2024",
+     "summary": "Битва за Авдеевку: 10 октября 2023 – 17 февраля 2024 (Wikipedia, список); 17 февраля 2024 украинские войска покинули город (BBC, Guardian). Событие 2014 года (авдеевская промзона) в списке автора не указано.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "BBC: Avdiivka: Ukraine troops leaving embattled town, 17 февраля 2024",
+       "url": "https://www.bbc.com/news/world-europe-68323366"
+      },
+      {
+       "title": "The Guardian, 17 февраля 2024",
+       "url": "https://www.theguardian.com/world/2024/feb/16/ukrainian-forces-give-up-some-positions-in-avdiivka-as-russian-assault-continues"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -819,11 +1078,20 @@
       2022,
       2023
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "3 июля 2022 – 20 мая 2023",
+     "summary": "Битва за Бахмут: 3 июля 2022 – 20 мая 2023, российская победа (Wikipedia, список). Бахмут также упомянут в событиях 2014 года: занят формированиями ДНР в апреле 2014, возвращён Украиной 6 июля 2014 (Wikipedia, Territorial control).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      },
+      {
+       "title": "Kyiv Independent: Russia takes Bakhmut, 21 мая 2023",
+       "url": "https://kyivindependent.com/russia-takes-bakhmut-taking-stock-of-the-wars-bloodiest-battle-so-far/"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -846,11 +1114,20 @@
       2024,
       2025
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "partial",
+     "date_label": "с 4 апреля 2024 (бои у города — с декабря 2023; окончание зависит от версии источников)",
+     "summary": "Wikipedia (список): Битва за Часов Яр начата 4 апреля 2024 (на странице обсуждения оспаривается — бои у окраин шли с декабря 2023 года). Окончание и статус города в 2025–2026 в найденных материалах не подтверждены.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      },
+      {
+       "title": "Battle of Chasiv Yar (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Chasiv_Yar"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -874,11 +1151,20 @@
       2023,
       2024
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "28 октября 2022 – 1 октября 2024",
+     "summary": "Битва за Угледар: 28 октября 2022 – 1 октября 2024 (Wikipedia, список); 1 октября 2024 The Telegraph сообщил о взятии Угледара Россией.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      },
+      {
+       "title": "The Daily Telegraph, 1 октября 2024",
+       "url": "https://www.telegraph.co.uk/world-news/2024/10/01/russias-biggest-victory-since-february-ukrainian-stronghold/"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -900,11 +1186,20 @@
      "years": [
       2023
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2023",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "3 августа 2022 – 16 января 2023",
+     "summary": "Битва за Соледар: 3 августа 2022 – 16 января 2023 (Wikipedia, список). Украина подтвердила переход города под российский контроль в середине января 2023 (MSN).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      },
+      {
+       "title": "MSN: Ukraine confirms that Russia has taken control of Soledar",
+       "url": "https://www.msn.com/en-us/news/world/ukraine-confirms-that-russia-has-taken-control-of-disputed-town-of-soledar/ar-AA16nYjG?li=BBnb7Kz"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -926,11 +1221,20 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2022",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "6 мая – 25 июня 2022",
+     "summary": "Битва за Северодонецк: 6 мая – 25 июня 2022, российская победа (Wikipedia, список). Украина вывела войска 24 июня (AP/Yahoo timeline).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      },
+      {
+       "title": "The Guardian: Last Ukrainian forces in Sievierodonetsk ordered to withdraw, 24 июня 2022",
+       "url": "https://www.theguardian.com/world/2022/jun/24/ukraine-forces-will-have-to-leave-sievierodonetsk-says-governor"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -953,11 +1257,20 @@
       2024,
       2025
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "partial",
+     "date_label": "2024 – начало 2026 (ISW: Россия взяла город, дата не уточнена)",
+     "summary": "ISW 25 февраля 2026: нет свидетельств присутствия украинских войск в Покровске с конца января 2026 года; ISW заключает, что российские войска заняли город ранее. Начало боёв (лето 2024) и точная дата требуют сверки. Wikipedia (статья о восточном фронте): наступление на Покровск усилилось в конце июля 2024; город взят в конце января 2026.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "ISW, 25 февраля 2026",
+       "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-february-25-2026/"
+      },
+      {
+       "title": "Eastern front of the Russo-Ukrainian war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eastern_Ukraine_campaign"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -980,11 +1293,20 @@
       2022,
       2023
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "partial",
+     "date_label": "2022 – 25 декабря 2023 (начало в версиях списка Wikipedia указано по-разному: 17 февраля и 18 апреля 2022)",
+     "summary": "Wikipedia (список боёв): Битва за Марьинку закончилась 25 декабря 2023; даты начала в разных версиях списка — 17 февраля 2022 и 18 апреля 2022, статья отдельно описывает усиление боёв в мае 2022 (ISW, 20 мая 2022). Существует отдельное событие «Битва за Марьинку (2015)», которое в вашем списке не указано — какое имелось в виду, нужно уточнить.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "List of military engagements during the Russian invasion of Ukraine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/List_of_military_engagements_during_the_Russian_invasion_of_Ukraine"
+      },
+      {
+       "title": "Battle of Marinka (2022–2023) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Marinka_(2022%E2%80%932023)"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -1006,11 +1328,24 @@
      "years": [
       2022
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "сентябрь – 1 октября 2022 (освобождение 1 октября); позже — бои 2023–2025 на Лиманском направлении",
+     "summary": "Харьковское контрнаступление (6 сентября – 2 октября 2022): 1 октября 2022 украинская армия освободила Лиман (Новая газета Европа; AP). Бои на Лиманском направлении продолжались и позже (ISW, Укр. правда, январь 2024).",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "AP: Russia withdraws troops after Ukraine encircles key city, 1 октября 2022",
+       "url": "https://apnews.com/article/russia-ukraine-business-kidnapping-government-and-politics-cce973f2c43dc0d85883d46642fc970c"
+      },
+      {
+       "title": "2022 Kharkiv counteroffensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/2022_Kharkiv_counteroffensive"
+      },
+      {
+       "title": "Novaya Gazeta Europe: Five weeks to pack up",
+       "url": "https://novayagazeta.eu/articles/2022/10/04/five-weeks-to-pack-up"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -1032,11 +1367,16 @@
      "years": [
       2024
      ],
-     "date_status": "needs_check",
-     "date_label": "годы ориентировочные",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "partial",
+     "date_label": "осень 2024 – конец декабря 2024",
+     "summary": "Euromaidan Press, 27 декабря 2024: ISW — российские войска, вероятно, захватили Курахово после двухмесячного наступления.",
      "note": "",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Euromaidan Press / ISW, 27 декабря 2024",
+       "url": "https://euromaidanpress.com/2024/12/27/isw-russian-forces-likely-capture-kurakhove-after-two-month-offensive/"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -1057,8 +1397,8 @@
      "title": "Днепр",
      "years": [],
      "date_status": "needs_check",
-     "date_label": "период не указан",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_label": "период и событие не указаны",
+     "summary": "В списке указан только город; конкретное событие и период не определены, поэтому описание не составлялось. Нужно уточнение.",
      "note": "",
      "sources": [],
      "scenario_id": ""
@@ -1069,10 +1409,10 @@
    "id": "tendra",
    "name": "Коса Тендра",
    "pos": [
-    538.0,
-    506.4
+    531.7,
+    508.8
    ],
-   "pos_status": "approx",
+   "pos_status": "exact",
    "region": "kherson",
    "priority": 2,
    "events": [
@@ -1152,11 +1492,20 @@
      "years": [
       2023
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2023",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "с 8 июня 2023 до конца 2023",
+     "summary": "2023 Ukrainian counteroffensive: начато 8 июня 2023 в Запорожской, Херсонской и Донецкой областях, завершено в конце 2023 (Wikipedia, список). Le Monde (25 октября 2023) и The Telegraph (12 ноября 2023) оценивали его как не достигшее целей.",
      "note": "Контрнаступление велось на нескольких направлениях; маркер условно в районе Запорожского направления.",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Le Monde, 25 октября 2023",
+       "url": "https://www.lemonde.fr/international/article/2023/10/26/guerre-en-ukraine-pourquoi-la-contre-offensive-de-kiev-est-en-echec_6196499_3210.html"
+      },
+      {
+       "title": "The Telegraph, 12 ноября 2023",
+       "url": "https://www.telegraph.co.uk/business/2023/11/12/ukraine-counteroffensive-failed-russia-putin-war-plan/"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -1208,11 +1557,20 @@
      "id": "novopavlivka_ev",
      "title": "Новопавловское направление",
      "years": [],
-     "date_status": "needs_check",
-     "date_label": "период не указан",
-     "summary": "Из названия неясно, о каком населённом пункте и периоде идёт речь. Нужно уточнить.",
+     "date_status": "partial",
+     "date_label": "период не указан (название участка фронта в сводках Генштаба Украины с 2022–2023)",
+     "summary": "«Новопавловское направление» — название участка фронта в сводках Генерального штаба ВСУ (Волновахский район Донецкой области; названы Великая Новосёлка, Угледар, Золотая Нива, Павловка, Пречистовка; Украинская правда, декабрь 2022 и январь 2023). Это направление, а не одна точка, поэтому координаты не показаны.",
      "note": "Координаты не подтверждены.",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Украинская правда: сводка Генштаба, 11 декабря 2022",
+       "url": "https://pravda.com.ua/eng/news/2022/12/11/7380293"
+      },
+      {
+       "title": "Украинская правда: сводка Генштаба, 14 января 2023",
+       "url": "https://pravda.com.ua/eng/news/2023/01/14/7384877"
+      }
+     ],
      "scenario_id": ""
     }
    ]
@@ -1231,7 +1589,7 @@
      "years": [],
      "date_status": "needs_check",
      "date_label": "период не указан",
-     "summary": "Название и место не подтверждены. Нужно уточнить.",
+     "summary": "Событие с таким названием в найденных источниках не обнаружено. Возможна путаница с сёлами Ольговка (в частности, в Херсонской области, упоминается в сводках Генштаба 2023–2024) — это не подтверждено. Нужно уточнение места и периода.",
      "note": "Координаты не подтверждены.",
      "sources": [],
      "scenario_id": ""
@@ -1256,11 +1614,28 @@
       2024,
       2025
      ],
-     "date_status": "needs_check",
-     "date_label": "предварительно: 2024–2025",
-     "summary": "Описание и даты ещё не сверены с источниками.",
+     "date_status": "verified",
+     "date_label": "6 августа 2024 – март/апрель 2025",
+     "summary": "6 августа 2024 украинские войска вошли в Курскую область (Reuters/Yahoo; Meduza). Суджа находилась под контролем Украины с середины августа 2024. 6 марта 2025 началось российское контрнаступление; 12–13 марта Россия заявила о взятии Суджи; 16 марта Генштаб Украины подтвердил отход из Суджи (Kyiv Independent). 26 апреля 2025 российское командование заявило о полном возвращении региона; украинский Генштаб это опроверг (AP/AOL).",
      "note": "Маркер условно в районе Суджи.",
-     "sources": [],
+     "sources": [
+      {
+       "title": "Reuters: Ukraine's attack and Russia's fightback in Kursk (timeline)",
+       "url": "https://www.yahoo.com/news/ukraines-attack-russias-fightback-kursk-101941842.html"
+      },
+      {
+       "title": "Meduza: Ukraine withdraws from Sudzha, 12 марта 2025",
+       "url": "https://meduza.io/en/feature/2025/03/12/ukraine-withdraws-from-sudzha-amid-russian-advance-in-kursk-region"
+      },
+      {
+       "title": "Kyiv Independent: Ukraine confirms withdrawal from Sudzha, 16 марта 2025",
+       "url": "https://kyivindependent.com/general-staff-confirms-withdrawal-from-sudzha-kursk-oblast/"
+      },
+      {
+       "title": "AP: What to know about the battle for Russia's Kursk region (26 апреля 2025)",
+       "url": "https://www.aol.com/know-battle-russias-kursk-region-163549265.html"
+      }
+     ],
      "scenario_id": ""
     }
    ]

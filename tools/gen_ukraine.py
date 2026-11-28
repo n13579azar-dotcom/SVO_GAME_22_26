@@ -423,7 +423,7 @@ def main():
                    "points": [r1(proj(*p)) for p in a[4]]} for a in AREAS],
         "labels": [{"text": l[0], "text_uk": l[1], "pos": r1(proj(l[2], l[3])), "kind": l[4]} for l in LABELS],
     }
-    cpos = {c[0]: snap(proj(c[3], c[4])) for c in CITIES}
+    cpos = {c[0]: proj(c[3], c[4]) for c in CITIES}
     geo["roads"] = [{"id": r[0], "name": r[1], "cities": r[2], "points": [r1(cpos[c]) for c in r[2]]} for r in ROADS]
     geo["cities"] = [{"id": c[0], "name": c[1], "name_uk": c[2], "pos": r1(cpos[c[0]]),
                       "tier": c[5], "region": c[6], "lon": c[3], "lat": c[4]} for c in CITIES]
@@ -451,12 +451,12 @@ def main():
     nev = 0
     stat = {}
     for (pid, name, lon, lat, pos_status, region, prio, events) in places_data.PLACES:
-        pos = (r1(snap(proj(lon, lat))) if (pos_status == "exact" and pid != "snake_island") else r1(proj(lon, lat))) if lon is not None else None
+        pos = r1(proj(lon, lat)) if lon is not None else None
         evs = []
         for (eid, title, years, dstat, dlabel, summary, srcs, note) in events:
             evs.append({"id": eid, "title": title, "years": years, "date_status": dstat, "date_label": dlabel,
                         "summary": summary, "note": note,
-                        "sources": [{"title": places_data.SRC[k][0], "url": places_data.SRC[k][1]} for k in srcs],
+                        "sources": [({"title": places_data.SRC[k][0], "url": places_data.SRC[k][1]} if isinstance(k, str) else {"title": k[0], "url": k[1]}) for k in srcs],
                         "scenario_id": eid if dstat == "fictional" else ""})
             nev += 1
             stat[dstat] = stat.get(dstat, 0) + 1
@@ -465,14 +465,17 @@ def main():
     with open(os.path.join(ROOT, "data/global_map/places.json"), "w", encoding="utf-8") as f:
         json.dump({"version": 1, "places": places}, f, ensure_ascii=False, indent=1)
     print("мест: %d, событий: %d, статусы дат: %s" % (len(places), nev, stat))
+    outside = [pl["id"] for pl in places if pl["pos"] and not any(point_in(tuple(pl["pos"]), poly) for poly in country)]
+    print("маркеры вне контура схемы (координаты реальные, неточность контура): %s" % outside)
     names = {"verified": "подтверждены", "partial": "частично", "needs_check": "ТРЕБУЕТ ПРОВЕРКИ", "fictional": "вымышленный тест"}
+    lines_out = outside
     lines = ["# Места и события глобальной карты", "",
              "Автогенерируется `tools/gen_ukraine.py` из `tools/places_data.py`. Список мест — из перечня автора проекта; новых событий не добавлено.", "",
-             "Статусы: **подтверждены** — сверено по источникам; **частично** — источники расходятся; **ТРЕБУЕТ ПРОВЕРКИ** — даты и описание не сверялись, годы ориентировочные.", "",
-             "| Место | Событие | Даты | Статус | Положение |", "|---|---|---|---|---|"]
+             "Статусы: **подтверждены** — дата есть в Wikipedia и минимум в одном независимом новостном/официальном источнике; **частично** — один источник, источники расходятся или не найдено окончание; **ТРЕБУЕТ ПРОВЕРКИ** — ничего не найдено либо неясно, что за событие. Ссылки на источники — в карточках внутри игры и в `places.json`.", "",
+             "| Место | Событие | Даты | Статус | Источников | Положение |", "|---|---|---|---|---|---|"]
     for pl in places:
         for ev in pl["events"]:
-            lines.append("| %s | %s | %s | %s | %s |" % (pl["name"], ev["title"], ev["date_label"], names[ev["date_status"]], pl["pos_status"]))
+            lines.append("| %s | %s | %s | %s | %d | %s |" % (pl["name"], ev["title"], ev["date_label"], names[ev["date_status"]], len(ev["sources"]), pl["pos_status"]))
     os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
     with open(os.path.join(ROOT, "docs/PLACES.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")

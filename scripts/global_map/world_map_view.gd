@@ -482,8 +482,7 @@ func _update_pinch() -> void:
 
 
 func _is_emulated(e: InputEvent) -> bool:
-	# Godot 4.2.2 uses device ID -1 for emulated input; the named constant is unavailable here.
-	return e.device == -1 or not _touches.is_empty()
+	return e.device == InputEvent.DEVICE_ID_EMULATION or not _touches.is_empty()
 
 
 func _on_mouse_button(e: InputEventMouseButton) -> void:
@@ -777,4 +776,4 @@ func _draw_legend() -> void:
 		_overlay.draw_colored_polygon(PackedVector2Array([c + Vector2(0, -7), c + Vector2(7, 0), c + Vector2(0, 7), c + Vector2(-7, 0)]), col)
 		_overlay.draw_string(font, Vector2(x + 18, y - 2), str(it[1]), HORIZONTAL_ALIGNMENT_LEFT, -1.0, 13, Color(1, 1, 1, 0.9))
 		x += 78.0 if str(it[0]) != "2024" else 88.0
-	_overlay.draw_string(font, Vector2(x + 4, y - 2), "тусклый маркер — даты не сверены", HORIZONTAL_ALIGNMENT_LEFT, -1.0, 12, Color(1, 1, 1, 0.7))
+	_overlay.draw_string(font, Vector2(x + 4, y - 2), "тусклый маркер — даты не подтверждены", HORIZONTAL_ALIGNMENT_LEFT, -1.0, 12, Color(1, 1, 1, 0.7))

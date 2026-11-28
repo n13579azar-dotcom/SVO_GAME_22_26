@@ -63,13 +63,13 @@ PLACES = [
    ("lysychansk_2022", "Лисичанск, 2022", [2022], "needs_check", "предварительно: 2022", NC, [], "Лисичанск назван в списке дважды; оставлены оба упоминания.")]),
  ("horlivka", "Горловка", 38.05, 48.30, "exact", "donetsk", 2, [
    ("horlivka_2014", "Горловка, 2014", [2014], "needs_check", "2014", NC, [], "")]),
- ("shakhtarsk", "Шахтёрск", 38.49, 48.06, "exact", "donetsk", 3, [
+ ("shakhtarsk", "Шахтёрск", 38.469, 48.047, "exact", "donetsk", 3, [
    ("shakhtarsk_2014", "Шахтёрск, 2014", [2014], "needs_check", "2014", NC, [], "")]),
- ("izvaryne", "Район Изварино (Южный котёл)", 39.88, 48.07, "approx", "luhansk", 2, [
+ ("izvaryne", "Изварино (район «Южного котла»)", 39.893, 48.2875, "approx", "luhansk", 2, [
    ("south_cauldron_2014", "Южный котёл, 2014", [2014], "needs_check", "предварительно: лето 2014",
     "Название «Южный котёл» не подтверждено в источниках, найденных при разработке. Рядом описаны бои у границы в районе Изварино (операция началась 12 июня 2014 года, Wikipedia). Нужно уточнить, о каком событии идёт речь.",
     ["border_2014_w"], "Место ориентировочное.")]),
- ("checkpoint_32", "32-й блокпост", None, None, "unknown", "luhansk", 3, [
+ ("checkpoint_32", "32-й блокпост (трасса Луганск – Лисичанск)", None, None, "unknown", "luhansk", 3, [
    ("checkpoint_32_2014", "32-й блокпост, 2014", [2014], "needs_check", "предварительно: осень 2014",
     "Найдено только упоминание боёв за 32-й блокпост осенью 2014 года. Место и даты требуют проверки.", [], "Координаты не подтверждены.")]),
  ("kupiansk", "Купянск", 37.62, 49.71, "exact", "kharkiv", 2, [("kupiansk_ev", "Купянск", [2022, 2023], "needs_check", "годы ориентировочные", NC, [], "")]),
@@ -99,7 +99,7 @@ PLACES = [
  ("lyman", "Лиман", 37.80, 49.00, "exact", "donetsk", 3, [("lyman_ev", "Лиман", [2022], "needs_check", "годы ориентировочные", NC, [], "")]),
  ("kurakhove", "Курахово", 37.28, 47.99, "exact", "donetsk", 3, [("kurakhove_ev", "Курахово", [2024], "needs_check", "годы ориентировочные", NC, [], "")]),
  ("dnipro", "Днепр", 35.05, 48.46, "exact", "dnipropetrovsk", 2, [("dnipro_ev", "Днепр", [], "needs_check", "период не указан", NC, [], "")]),
- ("tendra", "Коса Тендра", 31.75, 46.27, "approx", "kherson", 2, [
+ ("tendra", "Коса Тендра", 31.63, 46.24, "exact", "kherson", 2, [
    ("tendra_2024", "Коса Тендра, 2024", [2024], "verified", "28–29 февраля 2024; повторный рейд 7 августа 2024",
     "В ночь на 28 и утро 29 февраля 2024 года спецназ ВСУ высаживался на косу Тендра; операция была неудачной (Минобороны признало гибель четырёх человек). Об очередном рейде на косу украинская сторона заявила 7 августа 2024 года.",
     ["tendra_w", "tendra_kyivind"], "Положение косы на карте ориентировочное.")]),
@@ -127,3 +127,29 @@ PLACES = [
  ("test_kropyvnytskyi", "Кропивницкий (тест)", 32.26, 48.51, "exact", "kirovohrad", 3, [
    ("test_02", "Тестовый сценарий 2", [0], "fictional", "вымышленный", "Тестовая стычка для проверки механик. Не связана с реальными событиями.", [], "")]),
 ]
+
+
+# ---- Результаты проверки по источникам (tools/places_research.py) ----
+try:
+    from places_research import N as _N
+except ImportError:  # запуск не из каталога tools
+    import importlib.util, os
+    _spec = importlib.util.spec_from_file_location("places_research", os.path.join(os.path.dirname(__file__), "places_research.py"))
+    _m = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_m); _N = _m.N
+
+_UNUSED = []
+_rebuilt = []
+for _pl in PLACES:
+    _evs = []
+    for _ev in _pl[7]:
+        _eid, _title, _years, _dstat, _dlabel, _summary, _srcs, _note = _ev
+        _r = _N.get(_eid)
+        if _r:
+            _evs.append((_eid, _title, _years, _r["status"], _r["date"], _r["facts"], [tuple(x) for x in _r.get("src", [])], _note))
+        else:
+            _evs.append(_ev)
+    _rebuilt.append(_pl[:7] + (_evs,))
+PLACES = _rebuilt
+_known = {e[0] for p in PLACES for e in p[7]}
+_UNUSED = [k for k in _N if k not in _known]
+assert not _UNUSED, "результаты проверки для неизвестных событий: %s" % _UNUSED
