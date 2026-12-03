@@ -184,7 +184,8 @@
             420,
             940
           ],
-          "count": 4
+          "count": 4,
+          "formation": "inf"
         },
         {
           "type": "apc",
@@ -192,7 +193,8 @@
             300,
             1060
           ],
-          "count": 1
+          "count": 1,
+          "formation": "arm"
         },
         {
           "type": "tank",
@@ -200,7 +202,18 @@
             460,
             1120
           ],
-          "count": 1
+          "count": 1,
+          "formation": "arm"
+        }
+      ],
+      "formations": [
+        {
+          "id": "inf",
+          "name": "Стрелковая группа (вымышленная)"
+        },
+        {
+          "id": "arm",
+          "name": "Бронегруппа (вымышленная)"
         }
       ]
     },
@@ -228,7 +241,8 @@
             2736,
             940
           ],
-          "count": 4
+          "count": 4,
+          "formation": "inf"
         },
         {
           "type": "apc",
@@ -236,7 +250,8 @@
             2900,
             1060
           ],
-          "count": 1
+          "count": 1,
+          "formation": "arm"
         },
         {
           "type": "tank",
@@ -244,7 +259,18 @@
             2740,
             1120
           ],
-          "count": 1
+          "count": 1,
+          "formation": "arm"
+        }
+      ],
+      "formations": [
+        {
+          "id": "inf",
+          "name": "Стрелковая группа (вымышленная)"
+        },
+        {
+          "id": "arm",
+          "name": "Бронегруппа (вымышленная)"
         }
       ]
     }

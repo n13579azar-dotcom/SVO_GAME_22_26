@@ -1,0 +1,606 @@
+{
+ "id": "hist_slovyansk_2014",
+ "name": "Славянск, 5 июля 2014 (игровая реконструкция)",
+ "kind": "historical",
+ "date_label": "5 июля 2014",
+ "description": "Эпизод освобождения Славянска. По сайту 25-й бригады, 5 июля 2014 года силы бригады отразили атаку колонн тяжёлой техники у 5-го блокпоста под Славянском и в тот же день вместе с другими частями вошли в город. Игровая реконструкция: карта схематична (не топографическая копия), положение объектов, состав и численность сил, техника — условные. Исход боя не предопределён историей.",
+ "time_limit": 900,
+ "map": {
+  "size": [
+   3200,
+   2000
+  ],
+  "background": "#4b6b3a",
+  "features": [
+   {
+    "type": "road",
+    "points": [
+     [
+      0,
+      1000
+     ],
+     [
+      3200,
+      1000
+     ]
+    ],
+    "width": 36
+   },
+   {
+    "type": "road",
+    "points": [
+     [
+      1700,
+      0
+     ],
+     [
+      1700,
+      2000
+     ]
+    ],
+    "width": 28
+   },
+   {
+    "type": "road",
+    "points": [
+     [
+      1300,
+      700
+     ],
+     [
+      2200,
+      700
+     ]
+    ],
+    "width": 20
+   },
+   {
+    "type": "road",
+    "points": [
+     [
+      1300,
+      1320
+     ],
+     [
+      2200,
+      1320
+     ]
+    ],
+    "width": 20
+   },
+   {
+    "type": "forest",
+    "rect": [
+     150,
+     250,
+     520,
+     380
+    ]
+   },
+   {
+    "type": "forest",
+    "rect": [
+     250,
+     1450,
+     620,
+     340
+    ]
+   },
+   {
+    "type": "forest",
+    "rect": [
+     2350,
+     180,
+     520,
+     300
+    ]
+   },
+   {
+    "type": "forest",
+    "rect": [
+     2300,
+     1500,
+     480,
+     300
+    ]
+   },
+   {
+    "type": "water",
+    "rect": [
+     2560,
+     0,
+     120,
+     960
+    ]
+   },
+   {
+    "type": "water",
+    "rect": [
+     2560,
+     1040,
+     120,
+     960
+    ]
+   },
+   {
+    "type": "town",
+    "rect": [
+     1360,
+     760,
+     100,
+     100
+    ],
+    "style": "urban"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1360,
+     860,
+     100,
+     100
+    ],
+    "style": "urban"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1470,
+     760,
+     100,
+     100
+    ],
+    "style": "urban"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1470,
+     860,
+     100,
+     100
+    ],
+    "style": "urban"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1580,
+     760,
+     100,
+     100
+    ],
+    "style": "urban"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1580,
+     860,
+     100,
+     100
+    ],
+    "style": "urban"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1820,
+     760,
+     100,
+     100
+    ],
+    "style": "mixed"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1820,
+     860,
+     100,
+     100
+    ],
+    "style": "mixed"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1930,
+     760,
+     100,
+     100
+    ],
+    "style": "mixed"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1930,
+     860,
+     100,
+     100
+    ],
+    "style": "mixed"
+   },
+   {
+    "type": "town",
+    "rect": [
+     2040,
+     760,
+     100,
+     100
+    ],
+    "style": "mixed"
+   },
+   {
+    "type": "town",
+    "rect": [
+     2040,
+     860,
+     100,
+     100
+    ],
+    "style": "mixed"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1360,
+     1040,
+     100,
+     100
+    ],
+    "style": "village"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1360,
+     1150,
+     100,
+     100
+    ],
+    "style": "village"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1470,
+     1040,
+     100,
+     100
+    ],
+    "style": "village"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1470,
+     1150,
+     100,
+     100
+    ],
+    "style": "village"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1580,
+     1040,
+     100,
+     100
+    ],
+    "style": "village"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1580,
+     1150,
+     100,
+     100
+    ],
+    "style": "village"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1820,
+     1040,
+     100,
+     100
+    ],
+    "style": "urban"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1820,
+     1150,
+     100,
+     100
+    ],
+    "style": "urban"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1930,
+     1040,
+     100,
+     100
+    ],
+    "style": "urban"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1930,
+     1150,
+     100,
+     100
+    ],
+    "style": "urban"
+   },
+   {
+    "type": "town",
+    "rect": [
+     2040,
+     1040,
+     100,
+     100
+    ],
+    "style": "urban"
+   },
+   {
+    "type": "town",
+    "rect": [
+     2040,
+     1150,
+     100,
+     100
+    ],
+    "style": "urban"
+   }
+  ]
+ },
+ "objectives": [
+  {
+   "id": "obj_cp5",
+   "name": "5-й блокпост (условное положение)",
+   "pos": [
+    700,
+    1000
+   ],
+   "radius": 140,
+   "owner": "dpr_groups",
+   "capture_time": 12
+  },
+  {
+   "id": "obj_center",
+   "name": "Центр города",
+   "pos": [
+    1700,
+    1000
+   ],
+   "radius": 170,
+   "owner": "dpr_groups",
+   "capture_time": 12
+  },
+  {
+   "id": "obj_east",
+   "name": "Восточный выезд (условно)",
+   "pos": [
+    2450,
+    1000
+   ],
+   "radius": 140,
+   "owner": "dpr_groups",
+   "capture_time": 12
+  }
+ ],
+ "sides": [
+  {
+   "faction": "ua_af",
+   "role": "attacker",
+   "playable": true,
+   "home": [
+    300,
+    1000
+   ],
+   "ai": {
+    "aggression": 0.6,
+    "think_interval": 1.0
+   },
+   "win_conditions": [
+    "eliminate_enemy",
+    "control_all_points"
+   ],
+   "timeout_result": "defeat",
+   "formations": [
+    {
+     "id": "f25",
+     "name": "25 ОПДБр (игровая группа)",
+     "brigade_id": "ua_25_ovdbr"
+    },
+    {
+     "id": "f95",
+     "name": "95 ОДШБр (игровая группа)",
+     "brigade_id": "ua_95_oshbr"
+    },
+    {
+     "id": "f80",
+     "name": "80 ОДШБр (игровая группа)",
+     "brigade_id": "ua_80_oshbr"
+    }
+   ],
+   "units": [
+    {
+     "type": "infantry",
+     "pos": [
+      260,
+      920
+     ],
+     "count": 4,
+     "formation": "f25"
+    },
+    {
+     "type": "inf_at",
+     "pos": [
+      300,
+      980
+     ],
+     "count": 1,
+     "formation": "f25"
+    },
+    {
+     "type": "apc_btr80",
+     "pos": [
+      200,
+      1040
+     ],
+     "count": 2,
+     "formation": "f25"
+    },
+    {
+     "type": "infantry",
+     "pos": [
+      260,
+      1120
+     ],
+     "count": 3,
+     "formation": "f95"
+    },
+    {
+     "type": "inf_mg",
+     "pos": [
+      330,
+      1160
+     ],
+     "count": 1,
+     "formation": "f95"
+    },
+    {
+     "type": "apc_btr80",
+     "pos": [
+      200,
+      1180
+     ],
+     "count": 1,
+     "formation": "f95"
+    },
+    {
+     "type": "infantry",
+     "pos": [
+      380,
+      860
+     ],
+     "count": 3,
+     "formation": "f80"
+    },
+    {
+     "type": "inf_at",
+     "pos": [
+      440,
+      900
+     ],
+     "count": 1,
+     "formation": "f80"
+    },
+    {
+     "type": "ifv_bmp2",
+     "pos": [
+      300,
+      800
+     ],
+     "count": 1,
+     "formation": "f80"
+    }
+   ]
+  },
+  {
+   "faction": "dpr_groups",
+   "role": "defender",
+   "playable": false,
+   "home": [
+    2900,
+    1000
+   ],
+   "ai": {
+    "aggression": 0.7,
+    "think_interval": 1.0
+   },
+   "win_conditions": [
+    "eliminate_enemy",
+    "control_all_points"
+   ],
+   "timeout_result": "victory",
+   "formations": [
+    {
+     "id": "g1",
+     "name": "Формирования «ДНР» — группа 1 (условно)"
+    },
+    {
+     "id": "g2",
+     "name": "Формирования «ДНР» — группа 2 (условно)"
+    }
+   ],
+   "units": [
+    {
+     "type": "infantry",
+     "pos": [
+      1500,
+      800
+     ],
+     "count": 4,
+     "formation": "g1"
+    },
+    {
+     "type": "inf_mg",
+     "pos": [
+      1600,
+      880
+     ],
+     "count": 2,
+     "formation": "g1"
+    },
+    {
+     "type": "inf_at",
+     "pos": [
+      1560,
+      1100
+     ],
+     "count": 2,
+     "formation": "g1"
+    },
+    {
+     "type": "infantry",
+     "pos": [
+      1900,
+      1100
+     ],
+     "count": 4,
+     "formation": "g2"
+    },
+    {
+     "type": "inf_mg",
+     "pos": [
+      1980,
+      900
+     ],
+     "count": 1,
+     "formation": "g2"
+    },
+    {
+     "type": "apc_mtlb",
+     "pos": [
+      2100,
+      1000
+     ],
+     "count": 1,
+     "formation": "g2"
+    }
+   ]
+  }
+ ]
+}

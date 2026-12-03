@@ -1,0 +1,422 @@
+{
+ "version": 2,
+ "hold_seconds": 7.0,
+ "fade_seconds": 1.8,
+ "categories": {
+  "destroyed_buildings": "Разрушенные и повреждённые здания",
+  "graves": "Могилы (без видимых тел)",
+  "dead_person": "Снимки, на которых виден погибший человек",
+  "memorial_crowd": "Траурные акции",
+  "fire_event": "Документальные снимки пожаров и беспорядков",
+  "vehicles_aftermath": "Последствия боёв: техника",
+  "vehicles": "Техника",
+  "soldiers": "Военнослужащие",
+  "crowd_protest": "Митинги и акции",
+  "landscape": "Пейзажи и здания без людей"
+ },
+ "photos": [
+  {
+   "id": 1,
+   "file": "res://assets/menu/menu_01.jpg",
+   "original_name": "images (47).jpeg",
+   "size": [
+    588,
+    309
+   ],
+   "category": "destroyed_buildings",
+   "content_note": "Повреждённое многоэтажное здание, дым. Разрушенное здание, людей крупным планом нет.",
+   "enabled": false,
+   "reason": "Низкое разрешение (588 px) — размыто на весь экран."
+  },
+  {
+   "id": 2,
+   "file": "res://assets/menu/menu_02.jpg",
+   "original_name": "_7YOGGN7Pd8VeUsDajS13Q.jpg",
+   "size": [
+    1245,
+    712
+   ],
+   "category": "memorial_crowd",
+   "content_note": "Люди с чёрными шарами у здания; по виду — траурная акция. Погибших и тел нет.",
+   "enabled": false,
+   "reason": "Тема траура — решение об использовании за вами. Разрешение достаточное."
+  },
+  {
+   "id": 3,
+   "file": "res://assets/menu/menu_03.jpg",
+   "original_name": "images (46).jpeg",
+   "size": [
+    548,
+    364
+   ],
+   "category": "fire_event",
+   "content_note": "Горящее здание с толпой на площади; по внешнему виду похоже на Дом профсоюзов в Одессе (предположение, не проверено). Тел на снимке не видно.",
+   "enabled": false,
+   "reason": "Документальный снимок трагического события, низкое разрешение (548 px) — решение за вами."
+  },
+  {
+   "id": 4,
+   "file": "res://assets/menu/menu_04.jpg",
+   "original_name": "images (45).jpeg",
+   "size": [
+    547,
+    365
+   ],
+   "category": "landscape",
+   "content_note": "Здание с колоннами в ясный день, без людей.",
+   "enabled": false,
+   "reason": "Низкое разрешение (547 px)."
+  },
+  {
+   "id": 5,
+   "file": "res://assets/menu/menu_05.jpg",
+   "original_name": "images (44).jpeg",
+   "size": [
+    549,
+    364
+   ],
+   "category": "landscape",
+   "content_note": "Остров, вид с воздуха (по виду — остров Змеиный; не проверено).",
+   "enabled": false,
+   "reason": "Низкое разрешение (549 px)."
+  },
+  {
+   "id": 6,
+   "file": "res://assets/menu/menu_06.jpg",
+   "original_name": "image.jpg",
+   "size": [
+    1200,
+    841
+   ],
+   "category": "soldiers",
+   "content_note": "Военнослужащие у ворот с гербом, ежи. Документальный снимок, без пострадавших.",
+   "enabled": true,
+   "reason": "Подходит как фон."
+  },
+  {
+   "id": 7,
+   "file": "res://assets/menu/menu_07.jpg",
+   "original_name": "2014-03-09_-_Perevalne_military_base_-_0203.jpeg",
+   "size": [
+    4608,
+    3072
+   ],
+   "category": "soldiers",
+   "content_note": "Военнослужащие у ворот части. Имя файла указывает на Wikimedia Commons (Перевальное, 2014-03-09) — лицензию нужно проверить.",
+   "enabled": true,
+   "reason": "Подходит как фон; снимок большой, сжат до 1600 px."
+  },
+  {
+   "id": 8,
+   "file": "res://assets/menu/menu_08.jpg",
+   "original_name": "images (43).jpeg",
+   "size": [
+    670,
+    458
+   ],
+   "category": "soldiers",
+   "content_note": "Военнослужащий на фоне герба; на снимке есть водяной знак.",
+   "enabled": false,
+   "reason": "Низкое разрешение (670 px) и водяной знак."
+  },
+  {
+   "id": 9,
+   "file": "res://assets/menu/menu_09.jpg",
+   "original_name": "027a0000-0aff-0242-d60a-08da0cb75cb3_w1200_r1.jpg",
+   "size": [
+    1200,
+    675
+   ],
+   "category": "crowd_protest",
+   "content_note": "Люди с флагами на улице, на дороге военные грузовики.",
+   "enabled": true,
+   "reason": "Подходит как фон."
+  },
+  {
+   "id": 10,
+   "file": "res://assets/menu/menu_10.jpg",
+   "original_name": "images (40).jpeg",
+   "size": [
+    556,
+    359
+   ],
+   "category": "vehicles_aftermath",
+   "content_note": "Бронеавтомобили, на одном знак Z, на дороге обломки. Последствия боя; тел не видно.",
+   "enabled": false,
+   "reason": "Низкое разрешение (556 px); тема последствий боя — решение за вами."
+  },
+  {
+   "id": 11,
+   "file": "res://assets/menu/menu_11.jpg",
+   "original_name": "_124674190_tass_51118454.jpg",
+   "size": [
+    976,
+    549
+   ],
+   "category": "vehicles",
+   "content_note": "Бойцы на бронемашине у дорожного знака «Херсон». Имя файла указывает на TASS — лицензию нужно проверить.",
+   "enabled": true,
+   "reason": "Подходит как фон; источник агентский, лицензия не подтверждена."
+  },
+  {
+   "id": 12,
+   "file": "res://assets/menu/menu_12.jpg",
+   "original_name": "images (37).jpeg",
+   "size": [
+    739,
+    415
+   ],
+   "category": "vehicles",
+   "content_note": "Колонна танков в лесу. Документальный снимок.",
+   "enabled": false,
+   "reason": "Разрешение 739 px — на пределе; решение за вами."
+  },
+  {
+   "id": 13,
+   "file": "res://assets/menu/menu_13.jpg",
+   "original_name": "images (36).jpeg",
+   "size": [
+    678,
+    452
+   ],
+   "category": "vehicles_aftermath",
+   "content_note": "Сгоревшая техника на разрушенной улице. Последствия боя; тел не видно.",
+   "enabled": false,
+   "reason": "Низкое разрешение (678 px); тема последствий боя — решение за вами."
+  },
+  {
+   "id": 14,
+   "file": "res://assets/menu/menu_14.jpg",
+   "original_name": "images (35).jpeg",
+   "size": [
+    551,
+    362
+   ],
+   "category": "soldiers",
+   "content_note": "Военнослужащий в зимнем коридоре/на галерее.",
+   "enabled": false,
+   "reason": "Низкое разрешение (551 px)."
+  },
+  {
+   "id": 15,
+   "file": "res://assets/menu/menu_15.jpg",
+   "original_name": "08710000-0a00-0242-319b-08da223a5903_w1080_h608_s.jpg",
+   "size": [
+    1080,
+    608
+   ],
+   "category": "graves",
+   "content_note": "Могилы и свежевырытые ямы на кладбище, вид сверху (по вашему указанию — предположительно Буча; мной не проверено). На снимке нет видимых тел. Водяной знак агентства (AFP).",
+   "enabled": false,
+   "reason": "Тема захоронений — решение за вами; водяной знак агентства."
+  },
+  {
+   "id": 16,
+   "file": "res://assets/menu/menu_16.jpg",
+   "original_name": "1679068260-982.jpg",
+   "size": [
+    1080,
+    468
+   ],
+   "category": "destroyed_buildings",
+   "content_note": "Разрушенное здание с воздуха; на площади перед ним надпись «ДЕТИ». Тел не видно.",
+   "enabled": false,
+   "reason": "Чувствительный контекст места трагедии — решение за вами."
+  },
+  {
+   "id": 17,
+   "file": "res://assets/menu/menu_17.jpg",
+   "original_name": "371986294_688047260020574_9068850955545709446_n-e1693995108213.jpg",
+   "size": [
+    1280,
+    665
+   ],
+   "category": "destroyed_buildings",
+   "content_note": "Повреждённый жилой дом. На снимке логотип «Национальная полиция».",
+   "enabled": false,
+   "reason": "Логотип организации на снимке (я не убираю логотипы с чужих фото)."
+  },
+  {
+   "id": 18,
+   "file": "res://assets/menu/menu_18.jpg",
+   "original_name": "_99994925_hi020748953.jpg.webp",
+   "size": [
+    640,
+    360
+   ],
+   "category": "fire_event",
+   "content_note": "Огонь и кордон спецподразделений, ночью (по виду — протесты 2014 года; не проверено).",
+   "enabled": false,
+   "reason": "Разрешение 640 px; тема беспорядков — решение за вами."
+  },
+  {
+   "id": 19,
+   "file": "res://assets/menu/menu_19.jpg",
+   "original_name": "7f10dfee7522d92c4c590c6ad4d1c8f5.jpg",
+   "size": [
+    1200,
+    630
+   ],
+   "category": "crowd_protest",
+   "content_note": "Толпа с флагами на площади (по виду — Евромайдан; не проверено).",
+   "enabled": true,
+   "reason": "Подходит как фон."
+  },
+  {
+   "id": 20,
+   "file": "res://assets/menu/menu_20.jpg",
+   "original_name": "Euromaidan_in_Kiev_2014-02-19_12-00.jpg",
+   "size": [
+    250,
+    187
+   ],
+   "category": "destroyed_buildings",
+   "content_note": "Обгоревшее здание, внизу люди и флаги (по виду — Киев, 2014; не проверено).",
+   "enabled": false,
+   "reason": "Очень низкое разрешение (250 px). Имя файла: Euromaidan_in_Kiev_2014-02-19."
+  },
+  {
+   "id": 21,
+   "file": "res://assets/menu/menu_21.jpg",
+   "original_name": "images (34).jpeg",
+   "size": [
+    276,
+    183
+   ],
+   "category": "crowd_protest",
+   "content_note": "Митинг с российскими флагами.",
+   "enabled": false,
+   "reason": "Очень низкое разрешение (276 px)."
+  },
+  {
+   "id": 22,
+   "file": "res://assets/menu/menu_22.jpg",
+   "original_name": "images (32).jpeg",
+   "size": [
+    549,
+    364
+   ],
+   "category": "crowd_protest",
+   "content_note": "Митинг у здания администрации с флагами.",
+   "enabled": false,
+   "reason": "Низкое разрешение (549 px)."
+  },
+  {
+   "id": 23,
+   "file": "res://assets/menu/menu_23.jpg",
+   "original_name": "f61442d0-0d5c-11ef-82e8-cd354766a224.jpg.webp",
+   "size": [
+    640,
+    447
+   ],
+   "category": "crowd_protest",
+   "content_note": "Митинг у здания прокуратуры с флагами.",
+   "enabled": false,
+   "reason": "Низкое разрешение (640 px)."
+  },
+  {
+   "id": 24,
+   "file": "res://assets/menu/menu_24.jpg",
+   "original_name": "Взятие_под_контроль_аэродрома_на_территории_Украины_003.png",
+   "size": [
+    960,
+    540
+   ],
+   "category": "soldiers",
+   "content_note": "Военнослужащие идут по лётному полю. Похоже на кадр из видео.",
+   "enabled": true,
+   "reason": "Подходит как фон (кадр видео, лицензия не подтверждена)."
+  },
+  {
+   "id": 25,
+   "file": "res://assets/menu/menu_25.jpg",
+   "original_name": "Hostomel_after_the_battle_(962467).jpg",
+   "size": [
+    960,
+    640
+   ],
+   "category": "destroyed_buildings",
+   "content_note": "Разрушенный ангар, внутри обломки техники. Имя файла: Hostomel_after_the_battle — Wikimedia Commons; тел на снимке не видно.",
+   "enabled": true,
+   "reason": "Подходит как фон (разрушения без людей)."
+  },
+  {
+   "id": 26,
+   "file": "res://assets/menu/menu_26.jpg",
+   "original_name": "Battle_of_Hostomel,_04.03.2022,_Skirmish_Aftermath_(cropped).jpg",
+   "size": [
+    2000,
+    1333
+   ],
+   "category": "dead_person",
+   "content_note": "Документальный снимок последствий боя в Гостомеле (Battle of Hostomel, 04.03.2022): на улице разбитая техника, на земле виден погибший военнослужащий. Wikimedia Commons.",
+   "enabled": false,
+   "reason": "На снимке присутствует погибший человек — выключен по умолчанию, решение об использовании за вами."
+  },
+  {
+   "id": 27,
+   "file": "res://assets/menu/menu_27.jpg",
+   "original_name": "Без названия.jpeg",
+   "size": [
+    637,
+    358
+   ],
+   "category": "soldiers",
+   "content_note": "Бойцы в салоне вертолёта.",
+   "enabled": false,
+   "reason": "Разрешение 637 px."
+  },
+  {
+   "id": 28,
+   "file": "res://assets/menu/menu_28.jpg",
+   "original_name": "images (31).jpeg",
+   "size": [
+    588,
+    330
+   ],
+   "category": "soldiers",
+   "content_note": "Двое бойцов идут по полю; на кадре логотип «Окрема штурмова бригада».",
+   "enabled": false,
+   "reason": "Низкое разрешение (588 px) и логотип бригады."
+  },
+  {
+   "id": 29,
+   "file": "res://assets/menu/menu_29.jpg",
+   "original_name": "Командир_РДК.jpg",
+   "size": [
+    500,
+    333
+   ],
+   "category": "soldiers",
+   "content_note": "Бойцы с командиром (название файла: «Командир РДК»).",
+   "enabled": false,
+   "reason": "Низкое разрешение (500 px)."
+  },
+  {
+   "id": 30,
+   "file": "res://assets/menu/menu_30.jpg",
+   "original_name": "РДК (1).jpg",
+   "size": [
+    500,
+    333
+   ],
+   "category": "soldiers",
+   "content_note": "Групповое фото бойцов у БТР (название файла: «РДК»).",
+   "enabled": false,
+   "reason": "Низкое разрешение (500 px)."
+  },
+  {
+   "id": 31,
+   "file": "res://assets/menu/menu_31.jpg",
+   "original_name": "images (30).jpeg",
+   "size": [
+    588,
+    330
+   ],
+   "category": "soldiers",
+   "content_note": "Бойцы с флагами с символикой подразделения; крупные лица.",
+   "enabled": false,
+   "reason": "Низкое разрешение (588 px); флаги с символикой формирования — решение за вами."
+  }
+ ]
+}

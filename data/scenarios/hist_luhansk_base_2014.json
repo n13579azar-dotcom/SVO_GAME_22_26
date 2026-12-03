@@ -1,0 +1,353 @@
+{
+ "id": "hist_luhansk_base_2014",
+ "name": "Луганская пограничная база, 2–4 июня 2014 (игровая реконструкция)",
+ "kind": "historical",
+ "date_label": "2–4 июня 2014",
+ "description": "Блокада пограничной базы на окраине Луганска: нападение 2 июня 2014 года, осада до 4 июня (Wikipedia, RFE/RL, The Moscow Times). Игровая задача — удержать территорию базы до конца времени. Игровая реконструкция: карта схематична (не топографическая копия), положение объектов, состав и численность сил, техника — условные. Исход боя не предопределён историей.",
+ "time_limit": 600,
+ "map": {
+  "size": [
+   3200,
+   2000
+  ],
+  "background": "#4b6b3a",
+  "features": [
+   {
+    "type": "road",
+    "points": [
+     [
+      0,
+      1100
+     ],
+     [
+      3200,
+      1100
+     ]
+    ],
+    "width": 36
+   },
+   {
+    "type": "road",
+    "points": [
+     [
+      900,
+      1100
+     ],
+     [
+      900,
+      1700
+     ]
+    ],
+    "width": 20
+   },
+   {
+    "type": "road",
+    "points": [
+     [
+      2200,
+      300
+     ],
+     [
+      2200,
+      1100
+     ]
+    ],
+    "width": 20
+   },
+   {
+    "type": "forest",
+    "rect": [
+     1500,
+     250,
+     650,
+     330
+    ]
+   },
+   {
+    "type": "forest",
+    "rect": [
+     2300,
+     1450,
+     600,
+     330
+    ]
+   },
+   {
+    "type": "forest",
+    "rect": [
+     200,
+     1500,
+     500,
+     300
+    ]
+   },
+   {
+    "type": "building",
+    "rect": [
+     780,
+     820,
+     150,
+     70
+    ],
+    "kind": "industrial",
+    "hp": 420
+   },
+   {
+    "type": "building",
+    "rect": [
+     980,
+     820,
+     110,
+     70
+    ],
+    "kind": "industrial",
+    "hp": 380
+   },
+   {
+    "type": "building",
+    "rect": [
+     780,
+     940,
+     80,
+     60
+    ],
+    "kind": "house",
+    "hp": 240
+   },
+   {
+    "type": "building",
+    "rect": [
+     1120,
+     900,
+     70,
+     60
+    ],
+    "kind": "house",
+    "hp": 240
+   },
+   {
+    "type": "building",
+    "rect": [
+     820,
+     700,
+     60,
+     50
+    ],
+    "kind": "shop",
+    "hp": 240
+   },
+   {
+    "type": "town",
+    "rect": [
+     1500,
+     800,
+     100,
+     100
+    ],
+    "style": "village"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1600,
+     800,
+     100,
+     100
+    ],
+    "style": "village"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1500,
+     900,
+     100,
+     100
+    ],
+    "style": "village"
+   },
+   {
+    "type": "town",
+    "rect": [
+     1600,
+     900,
+     100,
+     100
+    ],
+    "style": "village"
+   }
+  ]
+ },
+ "objectives": [
+  {
+   "id": "obj_base",
+   "name": "Территория базы (условное положение)",
+   "pos": [
+    960,
+    900
+   ],
+   "radius": 170,
+   "owner": "ua_af",
+   "capture_time": 14
+  },
+  {
+   "id": "obj_road",
+   "name": "Дорога к городу (условно)",
+   "pos": [
+    1900,
+    1100
+   ],
+   "radius": 140,
+   "owner": "lpr_groups",
+   "capture_time": 12
+  }
+ ],
+ "sides": [
+  {
+   "faction": "ua_af",
+   "role": "defender",
+   "playable": true,
+   "home": [
+    950,
+    900
+   ],
+   "ai": {
+    "aggression": 0.5,
+    "think_interval": 1.0
+   },
+   "win_conditions": [
+    "eliminate_enemy",
+    "control_all_points"
+   ],
+   "timeout_result": "victory",
+   "formations": [
+    {
+     "id": "bg",
+     "name": "Пограничный отряд (игровая группа)"
+    }
+   ],
+   "units": [
+    {
+     "type": "infantry",
+     "pos": [
+      900,
+      880
+     ],
+     "count": 4,
+     "formation": "bg"
+    },
+    {
+     "type": "inf_mg",
+     "pos": [
+      1000,
+      900
+     ],
+     "count": 1,
+     "formation": "bg"
+    },
+    {
+     "type": "inf_at",
+     "pos": [
+      860,
+      960
+     ],
+     "count": 1,
+     "formation": "bg"
+    },
+    {
+     "type": "apc_btr80",
+     "pos": [
+      880,
+      1040
+     ],
+     "count": 1,
+     "formation": "bg"
+    }
+   ]
+  },
+  {
+   "faction": "lpr_groups",
+   "role": "attacker",
+   "playable": false,
+   "home": [
+    2800,
+    1000
+   ],
+   "ai": {
+    "aggression": 0.8,
+    "think_interval": 1.0
+   },
+   "win_conditions": [
+    "eliminate_enemy",
+    "control_all_points"
+   ],
+   "timeout_result": "defeat",
+   "formations": [
+    {
+     "id": "l1",
+     "name": "Формирования «ЛНР» — группа 1 (условно)"
+    },
+    {
+     "id": "l2",
+     "name": "Формирования «ЛНР» — группа 2 (условно)"
+    }
+   ],
+   "units": [
+    {
+     "type": "infantry",
+     "pos": [
+      2000,
+      820
+     ],
+     "count": 4,
+     "formation": "l1"
+    },
+    {
+     "type": "inf_mg",
+     "pos": [
+      2080,
+      900
+     ],
+     "count": 2,
+     "formation": "l1"
+    },
+    {
+     "type": "inf_at",
+     "pos": [
+      2100,
+      1000
+     ],
+     "count": 1,
+     "formation": "l1"
+    },
+    {
+     "type": "infantry",
+     "pos": [
+      2100,
+      1220
+     ],
+     "count": 4,
+     "formation": "l2"
+    },
+    {
+     "type": "apc_mtlb",
+     "pos": [
+      2250,
+      1160
+     ],
+     "count": 1,
+     "formation": "l2"
+    },
+    {
+     "type": "inf_mg",
+     "pos": [
+      2200,
+      1300
+     ],
+     "count": 1,
+     "formation": "l2"
+    }
+   ]
+  }
+ ]
+}

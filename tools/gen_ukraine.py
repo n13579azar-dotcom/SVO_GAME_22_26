@@ -334,6 +334,9 @@ def pole_of_inaccessibility(poly):
     return bp
 
 
+SCEN_LINK = {"slovyansk_2014": "hist_slovyansk_2014", "luhansk_base_2014": "hist_luhansk_base_2014", "donetsk_airport_2014": "hist_donetsk_airport_2014"}
+
+
 def main():
     import places_data
     preview = None
@@ -457,7 +460,7 @@ def main():
             evs.append({"id": eid, "title": title, "years": years, "date_status": dstat, "date_label": dlabel,
                         "summary": summary, "note": note,
                         "sources": [({"title": places_data.SRC[k][0], "url": places_data.SRC[k][1]} if isinstance(k, str) else {"title": k[0], "url": k[1]}) for k in srcs],
-                        "scenario_id": eid if dstat == "fictional" else ""})
+                        "scenario_id": eid if dstat == "fictional" else SCEN_LINK.get(eid, "")})
             nev += 1
             stat[dstat] = stat.get(dstat, 0) + 1
         places.append({"id": pid, "name": name, "pos": pos, "pos_status": pos_status, "region": region,

@@ -23,6 +23,9 @@ var places: Array = []
 var place_index: Dictionary = {}
 ## id события -> id места
 var _event_place: Dictionary = {}
+## Каталог бригад (data/brigades/brigades.json)
+var brigades: Array = []
+var brigade_index: Dictionary = {}
 
 
 func _ready() -> void:
@@ -42,6 +45,8 @@ func reload() -> void:
 	places.clear()
 	place_index.clear()
 	_event_place.clear()
+	brigades.clear()
+	brigade_index.clear()
 
 	var manifest: Variant = _read_json(MANIFEST_PATH)
 	if typeof(manifest) != TYPE_DICTIONARY:
@@ -84,6 +89,12 @@ func reload() -> void:
 			place_index[str(pl.get("id", ""))] = pl
 			for ev in pl.get("events", []):
 				_event_place[str(ev.get("id", ""))] = str(pl.get("id", ""))
+
+	var b_data: Variant = _read_json(str(manifest.get("brigades", "")))
+	if typeof(b_data) == TYPE_DICTIONARY:
+		for b in b_data.get("brigades", []):
+			brigades.append(b)
+			brigade_index[str(b.get("id", ""))] = b
 
 	for path in manifest.get("scenarios", []):
 		var s: Variant = _read_json(str(path))
@@ -137,6 +148,10 @@ func get_scenario(id: String) -> Dictionary:
 
 func get_territory(id: String) -> Dictionary:
 	return territories.get(id, {})
+
+
+func get_brigade(id: String) -> Dictionary:
+	return brigade_index.get(id, {})
 
 
 func get_place(id: String) -> Dictionary:

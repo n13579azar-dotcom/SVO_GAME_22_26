@@ -11,6 +11,9 @@ const SAVE_VERSION := 1
 const SCENE_MAIN_MENU := "res://scenes/main_menu/main_menu.tscn"
 const SCENE_WORLD_MAP := "res://scenes/world_map/world_map.tscn"
 const SCENE_BATTLE := "res://scenes/battle/battle.tscn"
+const SCENE_BRIGADES := "res://scenes/brigades/brigades.tscn"
+const SCENE_EQUIPMENT := "res://scenes/equipment/equipment.tscn"
+const SCENE_MY_BRIGADES := "res://scenes/my_brigades/my_brigades.tscn"
 
 ## territory_id -> {"owner": String, "control": String}
 var territories: Dictionary = {}
@@ -25,6 +28,10 @@ var last_territory_id: String = ""
 var last_place_id: String = ""
 ## Выбранный фильтр года на карте ("" — все)
 var map_filter: String = ""
+## Собственная бригада игрока, взятая в следующий бой ("" — не используется)
+var selected_custom_brigade: String = ""
+## Качество эффектов боя: 0 — низкое … 3 — максимальное (настройки графики — этап 21)
+var fx_quality: int = 2
 
 var current_scenario_id: String = ""
 var current_side: String = ""
@@ -84,6 +91,9 @@ func finish_scenario(scenario_id: String, side: String, result: Dictionary) -> v
 
 	# Итог боя НЕ перекрашивает области: вымышленный контроль не должен выглядеть как исторический факт.
 	# Прогресс игрока хранится в results и показывается на маркере места сценария.
+	var reward := {"victory": 1500, "draw": 500, "defeat": 200}.get(outcome, 200) as int
+	Economy.earn(reward, "Итог сценария: %s (%s)" % [str(DataLoader.get_scenario(scenario_id).get("name", scenario_id)), outcome])
+	result["reward"] = reward
 	results[scenario_id] = {
 		"outcome": outcome,
 		"side": side,

@@ -482,8 +482,7 @@ func _update_pinch() -> void:
 
 
 func _is_emulated(e: InputEvent) -> bool:
-	# Godot 4.2.2: emulated input uses device ID -1; avoid unavailable InputEvent constant.
-	return e.device == -1 or not _touches.is_empty()
+	return e.device == InputEvent.DEVICE_ID_EMULATION or not _touches.is_empty()
 
 
 func _on_mouse_button(e: InputEventMouseButton) -> void:

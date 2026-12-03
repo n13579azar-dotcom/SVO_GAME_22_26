@@ -49,8 +49,9 @@ func _draw() -> void:
 	for f in features:
 		if str(f.get("type", "")) == "town":
 			var r3 := _rect(f)
-			draw_rect(r3, Color("#6b7280"))
-			draw_rect(r3, Color("#374151"), false, 3.0)
+			# Подложка квартала (двор/асфальт); сами дома рисует buildings.gd
+			draw_rect(r3, Color("#59606b"))
+			draw_rect(r3, Color(0.2, 0.22, 0.26, 0.5), false, 2.0)
 
 	draw_rect(Rect2(Vector2.ZERO, map_size), Color(0.8, 0.15, 0.15, 0.9), false, 6.0)
 

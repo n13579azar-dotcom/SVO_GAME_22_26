@@ -36,7 +36,7 @@
        "url": "https://ukranews.com/en/news/1161297-12-years-ago-ukrainian-military-liberated-slovyansk-and-kramatorsk-from-russian-militants"
       }
      ],
-     "scenario_id": ""
+     "scenario_id": "hist_slovyansk_2014"
     }
    ]
   },
@@ -145,7 +145,7 @@
        "url": "https://www.themoscowtimes.com/2014/06/02/pro-russia-rebels-attack-ukrainian-border-guards-a36063/pdf"
       }
      ],
-     "scenario_id": ""
+     "scenario_id": "hist_luhansk_base_2014"
     }
    ]
   },
@@ -227,7 +227,7 @@
        "url": "https://ArmyUniversity.edu/schoolfiles/caso/LWP-125-Cyborgs-at-Little-Stalingrad-A-Brief-History-of-the-Battle-of-the-Donetsk-Airport.pdf"
       }
      ],
-     "scenario_id": ""
+     "scenario_id": "hist_donetsk_airport_2014"
     }
    ]
   },
@@ -680,12 +680,14 @@
    "events": [
     {
      "id": "donetsk_ev",
-     "title": "Донецк",
-     "years": [],
+     "title": "Донецк, 2014",
+     "years": [
+      2014
+     ],
      "date_status": "partial",
-     "date_label": "период не указан; по Wikipedia: город занят формированиями ДНР 7 апреля 2014",
-     "summary": "Wikipedia (Territorial control): Донецк захвачен формированиями ДНР 7 апреля 2014; город остаётся под их контролем (в таблице значится как удерживаемый Россией по состоянию на 22 февраля 2022). В вашем списке не указано, какой период и событие подразумеваются; требуется уточнение. Аэродромные бои 2014–2015 показаны отдельно.",
-     "note": "В списке: «Донецк» отдельно от аэропорта. Период уточнить.",
+     "date_label": "2014 (по Wikipedia: город занят формированиями ДНР 7 апреля 2014)",
+     "summary": "Wikipedia (Territorial control): Донецк захвачен формированиями ДНР 7 апреля 2014; город остаётся под их контролем (в таблице значится как удерживаемый Россией по состоянию на 22 февраля 2022). Год 2014 указан автором проекта; конкретное событие в городе (кроме аэродромных боёв, показанных отдельно) требует уточнения. Аэродромные бои 2014–2015 показаны отдельно.",
+     "note": "В списке: «Донецк» отдельно от аэропорта; год — 2014 (по уточнению автора проекта).",
      "sources": [
       {
        "title": "Territorial control during the Russo-Ukrainian War (Wikipedia)",

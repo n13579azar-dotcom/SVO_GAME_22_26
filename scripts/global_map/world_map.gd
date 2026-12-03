@@ -12,6 +12,7 @@ const STATUS_COLOR := {
 	"verified": Color("#86efac"), "partial": Color("#fde68a"),
 	"needs_check": Color("#fca5a5"), "fictional": Color("#cbd5e1"),
 }
+const CustomBrigadesScript := preload("res://scripts/core/custom_brigades.gd")
 const OUTCOME_NAMES := {"victory": "Победа", "defeat": "Поражение", "draw": "Ничья"}
 const FILTERS := [["", "Все"], ["2014", "2014"], ["2022", "2022"], ["2023", "2023"], ["2024", "2024+"], ["test", "Тест"], ["none", "Без года"]]
 
@@ -89,6 +90,14 @@ func _build_panel() -> void:
 	_start_btn.disabled = true
 	_start_btn.pressed.connect(_on_start)
 	outer.add_child(_start_btn)
+
+	var cb_label := Label.new()
+	cb_label.add_theme_font_size_override("font_size", 14)
+	cb_label.modulate = Color(1, 1, 1, 0.7)
+	var cbn := str(CustomBrigadesScript.get_brigade(GameState.selected_custom_brigade).get("name", ""))
+	cb_label.text = ("Ваша бригада в бою: " + cbn) if cbn != "" else "Своя бригада не выбрана (меню → Мои бригады)"
+	cb_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	outer.add_child(cb_label)
 
 	var back := _button("Назад в меню")
 	back.pressed.connect(func(): GameState.change_scene(GameState.SCENE_MAIN_MENU))
@@ -263,6 +272,9 @@ func _show_place(id: String) -> void:
 		if not res.is_empty():
 			_info.add_child(_label("Ваш результат: %s" % OUTCOME_NAMES.get(str(res.get("outcome", "")), "—"), 15))
 		if sid != "" and not DataLoader.get_scenario(sid).is_empty():
+			var scn_desc := _label(str(DataLoader.get_scenario(sid).get("description", "")), 13)
+			scn_desc.modulate = Color(1, 1, 1, 0.7)
+			_info.add_child(scn_desc)
 			var pb := _button("Играть: " + str(ev.get("title", "")))
 			pb.pressed.connect(_on_event_chosen.bind(sid))
 			_info.add_child(pb)

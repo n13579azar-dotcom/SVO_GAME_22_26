@@ -6,8 +6,12 @@
   "territories": "res://data/global_map/territories.json",
   "global_geo": "res://data/global_map/ukraine.json",
   "places": "res://data/global_map/places.json",
+  "brigades": "res://data/brigades/brigades.json",
   "scenarios": [
     "res://data/scenarios/test_01.json",
-    "res://data/scenarios/test_02.json"
+    "res://data/scenarios/test_02.json",
+    "res://data/scenarios/hist_slovyansk_2014.json",
+    "res://data/scenarios/hist_luhansk_base_2014.json",
+    "res://data/scenarios/hist_donetsk_airport_2014.json"
   ]
 }

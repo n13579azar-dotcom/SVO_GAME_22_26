@@ -1,0 +1,427 @@
+{
+ "id": "hist_donetsk_airport_2014",
+ "name": "Аэропорт Донецка, 2014–2015 (игровая реконструкция)",
+ "kind": "historical",
+ "date_label": "второй бой: с 28 сентября 2014",
+ "description": "Второй бой за аэропорт Донецка начался 28 сентября 2014 года и закончился в январе 2015 (Wikipedia, AUSA). В обороне участвовали подразделения 79-й, 80-й (3-й батальон), 95-й и других бригад — «киборги». Игровая задача — удержать терминал и вышку до конца времени. Игровая реконструкция: карта схематична (не топографическая копия), положение объектов, состав и численность сил, техника — условные. Исход боя не предопределён историей.",
+ "time_limit": 900,
+ "map": {
+  "size": [
+   3600,
+   2200
+  ],
+  "background": "#5a6b3f",
+  "features": [
+   {
+    "type": "road",
+    "points": [
+     [
+      0,
+      1100
+     ],
+     [
+      3600,
+      1100
+     ]
+    ],
+    "width": 72
+   },
+   {
+    "type": "road",
+    "points": [
+     [
+      0,
+      930
+     ],
+     [
+      3600,
+      930
+     ]
+    ],
+    "width": 26
+   },
+   {
+    "type": "road",
+    "points": [
+     [
+      1500,
+      930
+     ],
+     [
+      1500,
+      1700
+     ]
+    ],
+    "width": 22
+   },
+   {
+    "type": "road",
+    "points": [
+     [
+      2900,
+      0
+     ],
+     [
+      2900,
+      930
+     ]
+    ],
+    "width": 22
+   },
+   {
+    "type": "forest",
+    "rect": [
+     150,
+     200,
+     650,
+     320
+    ]
+   },
+   {
+    "type": "forest",
+    "rect": [
+     2600,
+     1500,
+     700,
+     380
+    ]
+   },
+   {
+    "type": "forest",
+    "rect": [
+     300,
+     1500,
+     560,
+     360
+    ]
+   },
+   {
+    "type": "building",
+    "rect": [
+     1700,
+     690,
+     260,
+     130
+    ],
+    "kind": "industrial",
+    "hp": 900
+   },
+   {
+    "type": "building",
+    "rect": [
+     1230,
+     710,
+     56,
+     56
+    ],
+    "kind": "industrial",
+    "hp": 520
+   },
+   {
+    "type": "building",
+    "rect": [
+     900,
+     740,
+     200,
+     90
+    ],
+    "kind": "industrial",
+    "hp": 600
+   },
+   {
+    "type": "building",
+    "rect": [
+     2350,
+     1290,
+     190,
+     90
+    ],
+    "kind": "industrial",
+    "hp": 520
+   },
+   {
+    "type": "building",
+    "rect": [
+     2650,
+     1290,
+     190,
+     90
+    ],
+    "kind": "industrial",
+    "hp": 520
+   },
+   {
+    "type": "building",
+    "rect": [
+     1300,
+     1260,
+     120,
+     80
+    ],
+    "kind": "industrial",
+    "hp": 420
+   },
+   {
+    "type": "town",
+    "rect": [
+     150,
+     800,
+     100,
+     100
+    ],
+    "style": "urban"
+   },
+   {
+    "type": "town",
+    "rect": [
+     150,
+     900,
+     100,
+     100
+    ],
+    "style": "mixed"
+   },
+   {
+    "type": "town",
+    "rect": [
+     250,
+     800,
+     100,
+     100
+    ],
+    "style": "industrial"
+   },
+   {
+    "type": "town",
+    "rect": [
+     250,
+     900,
+     100,
+     100
+    ],
+    "style": "village"
+   }
+  ]
+ },
+ "objectives": [
+  {
+   "id": "obj_new",
+   "name": "Новый терминал (условное положение)",
+   "pos": [
+    1830,
+    760
+   ],
+   "radius": 150,
+   "owner": "ua_af",
+   "capture_time": 16
+  },
+  {
+   "id": "obj_tower",
+   "name": "Диспетчерская вышка (условно)",
+   "pos": [
+    1260,
+    740
+   ],
+   "radius": 130,
+   "owner": "ua_af",
+   "capture_time": 14
+  },
+  {
+   "id": "obj_east",
+   "name": "Восточная часть лётного поля (условно)",
+   "pos": [
+    3000,
+    1000
+   ],
+   "radius": 160,
+   "owner": "dpr_groups",
+   "capture_time": 12
+  }
+ ],
+ "sides": [
+  {
+   "faction": "ua_af",
+   "role": "defender",
+   "playable": true,
+   "home": [
+    1600,
+    800
+   ],
+   "ai": {
+    "aggression": 0.5,
+    "think_interval": 1.0
+   },
+   "win_conditions": [
+    "eliminate_enemy",
+    "control_all_points"
+   ],
+   "timeout_result": "victory",
+   "formations": [
+    {
+     "id": "f79",
+     "name": "79 ОДШБр (игровая группа)",
+     "brigade_id": "ua_79_odshbr"
+    },
+    {
+     "id": "f95",
+     "name": "95 ОДШБр (игровая группа)",
+     "brigade_id": "ua_95_oshbr"
+    },
+    {
+     "id": "f80",
+     "name": "80 ОДШБр, 3-й батальон (игровая группа)",
+     "brigade_id": "ua_80_oshbr"
+    }
+   ],
+   "units": [
+    {
+     "type": "infantry",
+     "pos": [
+      1700,
+      860
+     ],
+     "count": 4,
+     "formation": "f79"
+    },
+    {
+     "type": "inf_mg",
+     "pos": [
+      1760,
+      900
+     ],
+     "count": 1,
+     "formation": "f79"
+    },
+    {
+     "type": "inf_at",
+     "pos": [
+      1900,
+      880
+     ],
+     "count": 1,
+     "formation": "f79"
+    },
+    {
+     "type": "infantry",
+     "pos": [
+      1230,
+      800
+     ],
+     "count": 3,
+     "formation": "f95"
+    },
+    {
+     "type": "inf_mg",
+     "pos": [
+      1300,
+      830
+     ],
+     "count": 1,
+     "formation": "f95"
+    },
+    {
+     "type": "infantry",
+     "pos": [
+      1850,
+      840
+     ],
+     "count": 3,
+     "formation": "f80"
+    },
+    {
+     "type": "inf_at",
+     "pos": [
+      1960,
+      860
+     ],
+     "count": 1,
+     "formation": "f80"
+    }
+   ]
+  },
+  {
+   "faction": "dpr_groups",
+   "role": "attacker",
+   "playable": false,
+   "home": [
+    3300,
+    1100
+   ],
+   "ai": {
+    "aggression": 0.85,
+    "think_interval": 1.0
+   },
+   "win_conditions": [
+    "eliminate_enemy",
+    "control_all_points"
+   ],
+   "timeout_result": "defeat",
+   "formations": [
+    {
+     "id": "d1",
+     "name": "Формирования «ДНР» — группа 1 (условно)"
+    },
+    {
+     "id": "d2",
+     "name": "Формирования «ДНР» — группа 2 (условно)"
+    }
+   ],
+   "units": [
+    {
+     "type": "infantry",
+     "pos": [
+      2900,
+      1160
+     ],
+     "count": 5,
+     "formation": "d1"
+    },
+    {
+     "type": "inf_mg",
+     "pos": [
+      2980,
+      1200
+     ],
+     "count": 2,
+     "formation": "d1"
+    },
+    {
+     "type": "inf_at",
+     "pos": [
+      2800,
+      1220
+     ],
+     "count": 2,
+     "formation": "d1"
+    },
+    {
+     "type": "tank_t72",
+     "pos": [
+      3150,
+      1060
+     ],
+     "count": 1,
+     "formation": "d2"
+    },
+    {
+     "type": "apc_mtlb",
+     "pos": [
+      3100,
+      1220
+     ],
+     "count": 2,
+     "formation": "d2"
+    },
+    {
+     "type": "infantry",
+     "pos": [
+      3000,
+      700
+     ],
+     "count": 4,
+     "formation": "d2"
+    }
+   ]
+  }
+ ]
+}
