@@ -470,6 +470,6 @@ static func _drone(ci: CanvasItem, s: float, facing: float, base: Color, accent:
 	var a := t * 60.0
 	for k in [Vector2(9, 9), Vector2(-9, 9), Vector2(9, -9), Vector2(-9, -9)]:
 		ci.draw_line(Vector2.ZERO, k * s, METAL, 1.4 * s)
-		var rc := k * s
+		var rc: Vector2 = k * s
 		ci.draw_circle(rc, 4.2 * s, Color(0.1, 0.1, 0.1, 0.25))
 		ci.draw_line(rc + Vector2(cos(a), sin(a)) * 4.6 * s, rc - Vector2(cos(a), sin(a)) * 4.6 * s, Color(0.85, 0.85, 0.85, 0.9), 1.3 * s)

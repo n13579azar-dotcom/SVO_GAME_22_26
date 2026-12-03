@@ -90,9 +90,9 @@ func reload() -> void:
 			for ev in pl.get("events", []):
 				_event_place[str(ev.get("id", ""))] = str(pl.get("id", ""))
 
-	var b_data: Variant = _read_json(str(manifest.get("brigades", "")))
-	if typeof(b_data) == TYPE_DICTIONARY:
-		for b in b_data.get("brigades", []):
+	var brigades_data: Variant = _read_json(str(manifest.get("brigades", "")))
+	if typeof(brigades_data) == TYPE_DICTIONARY:
+		for b in brigades_data.get("brigades", []):
 			brigades.append(b)
 			brigade_index[str(b.get("id", ""))] = b
 

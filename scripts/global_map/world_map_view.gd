@@ -482,7 +482,7 @@ func _update_pinch() -> void:
 
 
 func _is_emulated(e: InputEvent) -> bool:
-	return e.device == InputEvent.DEVICE_ID_EMULATION or not _touches.is_empty()
+	return e.device == -1 or not _touches.is_empty()
 
 
 func _on_mouse_button(e: InputEventMouseButton) -> void:

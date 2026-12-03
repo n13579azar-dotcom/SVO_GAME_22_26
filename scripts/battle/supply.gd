@@ -59,7 +59,7 @@ func _near_base(u: Node2D, bases: Dictionary) -> bool:
 
 
 func _resupply_ammo(u: Node2D, bases: Dictionary, step: float) -> void:
-	var need := u.max_ammo - u.ammo
+	var need = u.max_ammo - u.ammo
 	# 1) свой грузовик рядом
 	for t in battle.units:
 		if t == u or not is_instance_valid(t) or not t.alive or t.carried_by != null:

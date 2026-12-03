@@ -407,7 +407,7 @@ func on_shot(shooter: Node2D, target: Node2D) -> void:
 			buildings.damage_area(aim, 18.0, 6.0)
 		"atgm":
 			buildings.damage_area(aim, 30.0, 45.0)
-	var muzzle := shooter.position + Vector2.from_angle(shooter.facing) * (shooter.radius + 4.0)
+	var muzzle: Vector2 = shooter.position + Vector2.from_angle(shooter.facing) * (shooter.radius + 4.0)
 	fx.fire(muzzle, aim, weapon)
 
 

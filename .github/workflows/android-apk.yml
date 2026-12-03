@@ -183,7 +183,7 @@ jobs:
         working-directory: ${{ env.PROJECT_DIR }}
         run: |
           set -euo pipefail
-          for scene in main_menu/main_menu world_map/world_map battle/battle; do
+          for scene in main_menu/main_menu world_map/world_map battle/battle brigades/brigades equipment/equipment my_brigades/my_brigades; do
             log="$RUNNER_TEMP/logs/smoke_$(basename "$scene").log"
             echo "::group::Run res://scenes/$scene.tscn"
             godot --headless --path . "res://scenes/$scene.tscn" --quit-after 300 2>&1 | tee "$log"
